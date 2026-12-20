@@ -112,16 +112,15 @@ python experiments_v2/selectivity_joint_opt.py # joint amplitudes + electrode po
 ```
 
 Outputs land in `outputs/<experiment>/`. Heavier sweeps are wired for SLURM under
-`slurm/` — see `slurm/submit_all.sh`. To reproduce every figure and number in the
-paper from processed data, see **[REPRODUCE.md](REPRODUCE.md)**.
-
+`slurm/` — see `slurm/submit_all.sh`. See [REPRODUCE.md](REPRODUCE.md) for the original workflow.
 
 ## Reproducing the paper
 
-The processed data (golgi lead fields + all sweep / validation / phenomena
-outputs) is archived on Zenodo; `REPRODUCE.md` documents two paths — regenerating
-every figure from that processed data (fast, CPU-only), or re-running the full
-simulation pipeline from scratch (slow, GPU).
+For the Communications Engineering revision, follow the
+[R1b analysis guide](reproduction/commseng_r1b/README.md). It documents
+the additional data, checks, regenerated figures and limitations.
+
+The original processed data and GPU simulation workflow are described below.
 
 The Zenodo archive's top-level directories (`outputs/`, `duke_Ves/`) match the
 repository layout, so it unpacks directly at the repo root — no mapping or

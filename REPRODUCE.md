@@ -1,10 +1,12 @@
-# REPRODUCE.md — regenerating every figure, table, and headline number
+# Reproducing jaxon results
 
-This guide reproduces all results in the **jaxon** manuscript (*Journal of Neural
-Engineering*, under revision) from the archived data. It is the authoritative,
-tested companion to `experiments_v2/FIGURE_DATA_MAP.md` (the figure -> script ->
-data provenance map) and `experiments_v2/EXPERIMENTS.md` (the experiment design
-notes).
+For the Communications Engineering revision, use the
+[R1b reproduction guide](reproduction/commseng_r1b/README.md).
+The original workflow below uses earlier figure numbers and a single sparse draw.
+
+## Original manuscript workflow
+
+See experiments_v2/FIGURE_DATA_MAP.md and experiments_v2/EXPERIMENTS.md.
 
 There are **two reproduction paths**:
 

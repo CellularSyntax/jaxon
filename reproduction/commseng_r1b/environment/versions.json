@@ -1,0 +1,71 @@
+{
+  "simulation_checkout": "49d1c9cd2280f5f84566f243640b314da87b96b7",
+  "base_image_default": "nvcr.io/nvidia/pytorch:25.03-py3",
+  "container_python_package_directory": "python3.12",
+  "packages_selected": {
+    "jax": "0.6.2",
+    "jax_cuda12_pjrt": "0.6.2",
+    "jax_cuda12_plugin": "0.6.2",
+    "jaxley": "0.13.0",
+    "jaxlib": "0.6.2",
+    "matplotlib": "3.10.9",
+    "neuron": "9.0.1",
+    "numpy": "2.3.5",
+    "nvidia_cublas_cu12": "12.9.2.10",
+    "nvidia_cuda_nvcc_cu12": "12.9.86",
+    "nvidia_cuda_runtime_cu12": "12.9.79",
+    "nvidia_cudnn_cu12": "9.23.0.39",
+    "nvidia_cufft_cu12": "11.4.1.4",
+    "nvidia_cusolver_cu12": "11.7.5.82",
+    "nvidia_cusparse_cu12": "12.5.10.65",
+    "nvidia_nccl_cu12": "2.30.4",
+    "optax": "0.2.8",
+    "pandas": "2.3.3",
+    "pyfibers": "0.8.5",
+    "scipy": "1.17.1",
+    "torch": "2.7.0a0+7c8ec84dab.nv25.3",
+    "tqdm": "4.67.3"
+  },
+  "numpy_note": "numpy/version.py declares 2.3.5. Both 2.3.5 and 2.4.6 dist-info directories exist.",
+  "benchmark": {
+    "NVHPC": "24.11",
+    "CUDA": "12.6",
+    "compilers": [
+      "nvc",
+      "nvc++",
+      "nvcc"
+    ],
+    "generator": "Ninja",
+    "cmake": {
+      "CMAKE_BUILD_TYPE": "Release",
+      "CMAKE_CUDA_ARCHITECTURES": "80;90",
+      "CMAKE_PROJECT_VERSION": "9.0.1",
+      "CORENRN_ENABLE_GPU": "ON",
+      "NRN_ENABLE_CORENEURON": "ON",
+      "NRN_ENABLE_DOCS": "OFF",
+      "NRN_ENABLE_INTERVIEWS": "OFF",
+      "NRN_ENABLE_MPI": "OFF",
+      "NRN_ENABLE_PYTHON": "ON",
+      "NRN_ENABLE_RX3D": "OFF",
+      "NRN_ENABLE_TESTS": "OFF",
+      "PYTHON_VERSION": "3.10.12"
+    }
+  },
+  "waveform_initial_arm_order": [
+    "wave_ls",
+    "rect_ls",
+    "wave_bal",
+    "rect_cont",
+    "wave_free"
+  ],
+  "n10k_chunk_defaults": {
+    "BYTES_PER_FIBCFG": 900000,
+    "N_FIB_CHUNK": 26000
+  },
+  "smart_initialization_step_mA": 0.01,
+  "diameter_variation": {
+    "diameter_um": 5.7,
+    "diameter_cv": 0.15,
+    "rng_seed": 1
+  }
+}

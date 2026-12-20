@@ -1,0 +1,26 @@
+{
+  "title": "jaxon — a differentiable, GPU-native simulator for peripheral nerve fiber models",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Lung, David",
+      "affiliation": "Medical University of Vienna"
+    },
+    {
+      "name": "Haberbusch, Max",
+      "affiliation": "Medical University of Vienna",
+      "orcid": "0000-0003-0712-4893"
+    }
+  ],
+  "description": "<p>jaxon simulates peripheral nerve fibers and supports optimization of electrical stimulation. The manuscript reproduction workflow checks processed simulation results and regenerates selected figures on CPU.</p><p>This work was supported by the Medical University of Vienna Focus Grant M (project VAGUSPEC).</p>",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": ["peripheral nerve stimulation", "vagus nerve", "differentiable simulation", "JAX", "GPU"],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25446013",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ]
+}
